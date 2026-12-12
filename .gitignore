@@ -1,0 +1,51 @@
+# Huawei MediaPad M5 Lite 10 project — .gitignore
+
+# Large binaries — do not track in git
+*.raw
+*.img
+*.bin
+*.zip
+*.apk
+*.o
+*.a
+*.so
+*.mp4
+
+# Kernel build artifacts (large, config-shifted rebuild — not authoritative)
+build_artifacts/
+config
+config.gz
+System.map*
+vmlinux*
+
+# CVE source build outputs
+unlock/cve-source/libs/
+unlock/cve-source/obj/
+unlock/cve-source/*.o
+unlock/cve-source/*.a
+
+# Logs — keep only key ones, ignore session output
+logs/*.out
+logs/unlock_run*_session*.out
+logs/phase*_session*.out
+
+# Backups — binary partition dumps, do not track
+backup/*/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Temporary scripts
+/tmp/*
+/var/*
+
+# Editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Embedded repositories (removed)
+unlock/cve-source/setools-android/

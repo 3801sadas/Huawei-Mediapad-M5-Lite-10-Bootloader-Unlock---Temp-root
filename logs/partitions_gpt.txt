@@ -1,0 +1,64 @@
+# BAH2-W19 partition table (GPT) — extracted from stock UPDATE.APP
+# Source: C:\d\root\huawei\update\UPDATE.APP
+# Container: Huawei UPDATE.APP, header tag HW7x27, build 2019.08.16, ver 11.43.47
+# GPT: disk_guid=f9f21fff-a8d4-5f0e-9746-594869aec34e, 57 partitions
+# Parsed with tools (GPT entries at embedded EFI PART + 512).
+#
+# name                             first_lba      last_lba       sectors
+vrl                              1024           1535           512
+vrl_backup                       1536           2047           512
+fw_lpm3                          2048           2559           512
+frp                              2560           4095           1536
+fastboot                         4096           12287          8192
+modemnvm_factory                 12288          20479          8192
+nvme                             20480          32767          12288
+oeminfo                          32768          163839         131072
+reserved3                        163840         172031         8192
+modemnvm_backup                  172032         180223         8192
+modemnvm_img                     180224         196607         16384
+modemnvm_system                  196608         204799         8192
+secure_storage                   204800         270335         65536
+reserved4                        270336         274431         4096
+reserved5                        274432         278527         4096
+persist                          278528         282623         4096
+modem_secure                     282624         311295         28672
+modem_om                         311296         376831         65536
+splash2                          376832         507903         131072
+misc                             507904         511999         4096
+modemnvm_update                  512000         561151         49152
+reserved2                        561152         684031         122880
+teeos                            684032         692223         8192
+trustfirmware                    692224         696319         4096
+sensorhub                        696320         729087         32768
+fw_hifi                          729088         753663         24576
+erecovery_kernel                 753664         802815         49152
+erecovery_ramdisk                802816         868351         65536
+erecovery_vendor                 868352         901119         32768
+kernel                           901120         950271         49152
+ramdisk                          950272         983039         32768
+recovery_ramdisk                 983040         1048575        65536
+recovery_vendor                  1048576        1081343        32768
+dts                              1081344        1138687        57344
+dto                              1138688        1146879        8192
+modem_fw                         1146880        1343487        196608
+recovery_vbmeta                  1343488        1345535        2048
+erecovery_vbmeta                 1345536        1347583        2048
+reserved8                        1347584        1351679        4096
+dfx                              1351680        1384447        32768
+vbmeta                           1384448        1392639        8192
+cache                            1392640        1654783        262144
+odm                              1654784        1916927        262144
+hisitest0                        1916928        1921023        4096
+hisitest1                        1921024        1925119        4096
+hisitest2                        1925120        1933311        8192
+patch                            1933312        1998847        65536
+bootfail_info                    1998848        2002943        4096
+rrecord                          2002944        2035711        32768
+reserved9                        2035712        2080767        45056
+preload                          2080768        2097151        16384
+system                           2097152        9338879        7241728
+cust                             9338880        9732095        393216
+version                          9732096        10321919       589824
+vendor                           10321920       11927551       1605632
+product                          11927552       12320767       393216
+userdata                         12320768       20709375       8388608

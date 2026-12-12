@@ -1,0 +1,62 @@
+# BAH2-W19 partition name -> block device (from live device, non-root)
+# Source: adb shell ls -l /dev/block/platform/hi_mci.0/by-name
+# Captured: 2026-12-11, device serial J5JNU18917103668
+#
+# name                 -> block device
+vrl                  -> /dev/block/mmcblk0p1
+vrl_backup           -> /dev/block/mmcblk0p2
+fw_lpm3              -> /dev/block/mmcblk0p3
+frp                  -> /dev/block/mmcblk0p4
+fastboot             -> /dev/block/mmcblk0p5
+modemnvm_factory     -> /dev/block/mmcblk0p6
+nvme                 -> /dev/block/mmcblk0p7
+oeminfo              -> /dev/block/mmcblk0p8
+reserved3            -> /dev/block/mmcblk0p9
+modemnvm_backup      -> /dev/block/mmcblk0p10
+modemnvm_img         -> /dev/block/mmcblk0p11
+modemnvm_system      -> /dev/block/mmcblk0p12
+secure_storage       -> /dev/block/mmcblk0p13
+reserved4            -> /dev/block/mmcblk0p14
+reserved5            -> /dev/block/mmcblk0p15
+persist              -> /dev/block/mmcblk0p16
+modem_secure         -> /dev/block/mmcblk0p17
+modem_om             -> /dev/block/mmcblk0p18
+splash2              -> /dev/block/mmcblk0p19
+misc                 -> /dev/block/mmcblk0p20
+modemnvm_update      -> /dev/block/mmcblk0p21
+reserved2            -> /dev/block/mmcblk0p22
+teeos                -> /dev/block/mmcblk0p23
+trustfirmware        -> /dev/block/mmcblk0p24
+sensorhub            -> /dev/block/mmcblk0p25
+fw_hifi              -> /dev/block/mmcblk0p26
+erecovery_kernel     -> /dev/block/mmcblk0p27
+erecovery_ramdisk    -> /dev/block/mmcblk0p28
+erecovery_vendor     -> /dev/block/mmcblk0p29
+kernel               -> /dev/block/mmcblk0p30
+ramdisk              -> /dev/block/mmcblk0p31
+recovery_ramdisk     -> /dev/block/mmcblk0p32
+recovery_vendor      -> /dev/block/mmcblk0p33
+dts                  -> /dev/block/mmcblk0p34
+dto                  -> /dev/block/mmcblk0p35
+modem_fw             -> /dev/block/mmcblk0p36
+recovery_vbmeta      -> /dev/block/mmcblk0p37
+erecovery_vbmeta     -> /dev/block/mmcblk0p38
+reserved8            -> /dev/block/mmcblk0p39
+dfx                  -> /dev/block/mmcblk0p40
+vbmeta               -> /dev/block/mmcblk0p41
+cache                -> /dev/block/mmcblk0p42
+odm                  -> /dev/block/mmcblk0p43
+hisitest0            -> /dev/block/mmcblk0p44
+hisitest1            -> /dev/block/mmcblk0p45
+hisitest2            -> /dev/block/mmcblk0p46
+patch                -> /dev/block/mmcblk0p47
+bootfail_info        -> /dev/block/mmcblk0p48
+rrecord              -> /dev/block/mmcblk0p49
+reserved9            -> /dev/block/mmcblk0p50
+preload              -> /dev/block/mmcblk0p51
+system               -> /dev/block/mmcblk0p52
+cust                 -> /dev/block/mmcblk0p53
+version              -> /dev/block/mmcblk0p54
+vendor               -> /dev/block/mmcblk0p55
+product              -> /dev/block/mmcblk0p56
+userdata             -> /dev/block/mmcblk0p57
