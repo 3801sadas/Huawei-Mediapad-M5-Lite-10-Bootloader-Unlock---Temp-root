@@ -55,7 +55,7 @@ backup/        Factory nvme + partition backups (pre-unlock)
 target/        Kernel image and build artifacts
 ```
 
-## How to use the transient root
+## How to use the temp root
 
 One attempt per clean boot (the UAF needs a clean heap; repeated attempts hang):
 
